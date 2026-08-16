@@ -26,7 +26,7 @@ music_player/
    ```
 3. Add your files:
    - Put a background image at `assets/background.jpg` (any size, it gets scaled
-     to fit the window — jpg or png both work, just keep the filename/extension
+     to fit the window , jpg or png both work, just keep the filename/extension
      matching what's in `main.py`, or edit `BACKGROUND_IMAGE` at the top of
      `main.py`).
    - Put your `.mp3` files inside `assets/songs/`. The playlist order is
